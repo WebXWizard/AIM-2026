@@ -1,224 +1,447 @@
-# 🚀 DevOps + Cloud + AI Learning Journey
+# 🚀 DevOps + Cloud + AI Learning Repository
 
-Welcome to my DevOps, Cloud, and AI learning repository.
-
-This repository documents my journey from a MERN Stack Developer to a DevOps Engineer through hands-on practice, projects, notes, and real-world implementations.
-
-## 🎯 Goal
-
-To become a Production-Ready DevOps Engineer by mastering:
-
-* Linux Administration
-* Git & GitHub
-* Shell Scripting
-* AWS Cloud
-* Docker
-* Jenkins
-* SonarQube
-* DevSecOps
-* Terraform
-* Ansible
-* Kubernetes
-* Monitoring & Observability
-* GitOps
-* AI for DevOps
+> A complete hands-on journey covering DevOps, Cloud Computing, DevSecOps, Kubernetes, Infrastructure as Code, Monitoring, GitOps, Python Automation, MLOps, and AI for DevOps.
 
 ---
 
-## 🛠️ Tech Stack
+# 👨‍💻 About This Repository
 
-### Operating Systems
+This repository contains my complete DevOps learning journey, including:
 
-* Linux (Ubuntu)
+* Notes
+* Hands-on Labs
+* Assignments
+* Real-World Projects
+* Production-Grade Implementations
+* Interview Preparation
+* Troubleshooting Guides
+* Automation Scripts
 
-### Version Control
+My goal is to become a Production-Ready DevOps Engineer capable of designing, automating, deploying, monitoring, and securing cloud-native applications.
 
-* Git
-* GitHub
+---
 
-### Cloud Platforms
+# 🎯 Learning Roadmap
 
-* AWS
+## MODULE 01 - DevOps & DevSecOps Fundamentals
 
-### Containerization
+### Topics Covered
 
-* Docker
-* Docker Compose
+* Introduction to DevOps
+* DevOps Lifecycle
+* SDLC Models
+* Agile Methodology
+* DevSecOps Fundamentals
+* CI/CD Concepts
+* Corporate DevOps Workflow
+* Deployment Strategies
 
-### CI/CD
+  * Blue-Green Deployment
+  * Canary Deployment
+  * Rolling Deployment
+  * Recreate Deployment
 
-* Jenkins
-* GitHub Actions
+### Projects
 
-### Infrastructure as Code
+* DevOps Workflow Simulation
+* CI/CD Architecture Design
 
-* Terraform
+---
 
-### Configuration Management
+## MODULE 02 - Linux & Shell Scripting
 
-* Ansible
+### Topics Covered
 
-### Container Orchestration
+* Linux Fundamentals
+* Linux Architecture
+* File System
+* User Management
+* Group Management
+* Permissions
+* Networking
+* Process Management
+* Package Management
+* SSH
+* System Monitoring
+* Cron Jobs
+* Troubleshooting
+* Namespaces & Cgroups
 
-* Kubernetes
+### Shell Scripting
 
-### Monitoring
+* Variables
+* Loops
+* Functions
+* Arrays
+* Case Statements
+* Error Handling
+* Regex
+* Automation Scripts
 
-* Prometheus
-* Grafana
+### Projects
 
-### DevSecOps
+* Linux Administration Lab
+* Automated Backup Script
+* Log Monitoring Script
+
+---
+
+## MODULE 03 - Git & GitHub
+
+### Topics Covered
+
+* Git Fundamentals
+* GitHub Workflow
+* Branching Strategy
+* Merge & Rebase
+* Cherry Pick
+* Stash
+* Reset
+* Revert
+* Pull Requests
+* Git Troubleshooting
+
+### Projects
+
+* Team Collaboration Workflow
+* Corporate Git Branching Strategy
+
+---
+
+## MODULE 04 - Build Tools
+
+### Topics Covered
+
+* Maven
+* NPM
+* Python Package Management
+* NuGet
+* Dependency Management
+* Multi-Tier Application Builds
+
+### Projects
+
+* NodeJS + MySQL Application
+* Python + PostgreSQL Application
+* Java Application Build Pipeline
+
+---
+
+## MODULE 05 - Jenkins CI/CD
+
+### Topics Covered
+
+* Jenkins Setup
+* Jenkins Pipelines
+* Declarative Pipelines
+* Pipeline as Code
+* Webhooks
+* Jenkins Agents
+* Docker Agents
+* RBAC
+* Jenkins Backup
+* Notifications
+* HashiCorp Vault Integration
+
+### Integrations
 
 * SonarQube
+* Nexus
+* Docker
+* Kubernetes
+* Security Tools
+
+### Projects
+
+* End-to-End CI/CD Pipeline
+* Multi-Tier Application Deployment
+
+---
+
+## MODULE 06 - SonarQube
+
+### Topics Covered
+
+* SonarQube Setup
+* Quality Profiles
+* Rules & Gates
+* Code Coverage
+* Webhooks
+* Reports Generation
+
+### Projects
+
+* SonarQube + Jenkins
+* SonarQube + GitHub Actions
+
+---
+
+## MODULE 07 - DevSecOps & Security
+
+### Topics Covered
+
 * Trivy
 * OWASP Dependency Check
+* Prowler
+* Dockle
+* Checkov
+* Gitleaks
+* SBOM
+* HashiCorp Vault
 
-### AI for DevOps
+### Projects
 
-* AI Automation
-* Prompt Engineering
-* AI-Assisted Operations
-
----
-
-## 📚 Repository Structure
-
-```text
-DevOps-Cloud-AI/
-│
-├── Linux/
-├── Shell-Scripting/
-├── Git-GitHub/
-├── AWS/
-├── Docker/
-├── Jenkins/
-├── SonarQube/
-├── Security-Tools/
-├── Terraform/
-├── Ansible/
-├── Kubernetes/
-├── Monitoring/
-├── GitOps/
-├── Python-for-DevOps/
-├── AI-for-DevOps/
-└── Projects/
-```
+* Security Scanning Pipeline
+* DevSecOps CI/CD Workflow
 
 ---
 
-## 🚀 Projects
+## MODULE 08 - Nexus Artifact Repository
 
-### ✅ AWS EC2 Linux Administration
+### Topics Covered
 
-* EC2 Setup
-* IAM Configuration
-* Security Groups
-* SSH Management
+* Artifact Management
+* Nexus Setup
+* Repository Management
+* Docker Registry
+* Artifact Promotion
 
-### ✅ Dockerized MERN Application
+### Projects
 
-* Multi-Container Setup
+* Nexus Integration with Jenkins
+
+---
+
+## MODULE 09 - Docker
+
+### Topics Covered
+
+* Docker Fundamentals
+* Docker Images
+* Docker Containers
+* Dockerfile
+* Multi-Stage Builds
 * Docker Compose
-* Environment Variables
+* Networking
+* Volumes
+* Docker Security
 
-### ✅ Jenkins CI/CD Pipeline
+### Projects
 
-* Automated Build
-* Automated Testing
-* Automated Deployment
+* Dockerized MERN Application
+* Multi-Container Deployment
 
-### 🔄 Terraform AWS Infrastructure
+---
 
-* VPC
-* EC2
-* Security Groups
-* S3
+## MODULE 10 - Kubernetes
 
-### 🔄 Kubernetes Deployment
+### Topics Covered
 
 * Pods
+* ReplicaSets
 * Deployments
 * Services
 * Ingress
+* ConfigMaps
+* Secrets
+* Helm
+* EKS
+* AKS
+* ArgoCD
+* GitOps
+* Service Mesh (Istio)
 
-### 🔄 Monitoring Stack
+### Projects
+
+* Full Stack Kubernetes Deployment
+* GitOps Mega Project
+* Helm Chart Project
+* Kubernetes Microservices Project
+* Blue-Green Deployment
+* Canary Deployment
+
+---
+
+## MODULE 11 - Azure DevOps
+
+### Topics Covered
+
+* Azure Repos
+* Azure Pipelines
+* Azure Artifacts
+* Azure Container Registry
+* Azure Kubernetes Service
+
+### Projects
+
+* Azure DevOps CI/CD Pipeline
+* AKS Deployment Project
+
+---
+
+## MODULE 12 - Terraform
+
+### Topics Covered
+
+* Infrastructure as Code
+* Terraform Providers
+* Resources
+* State Management
+* Variables
+* Modules
+* Remote Backend
+* Terraform with AWS
+* Terraform with Jenkins
+
+### Projects
+
+* AWS Infrastructure Automation
+* Production Infrastructure Deployment
+
+---
+
+## MODULE 13 - Ansible
+
+### Topics Covered
+
+* Inventory Management
+* Playbooks
+* Roles
+* Collections
+* Dynamic Inventory
+* Automation Workflows
+
+### Projects
+
+* Automated Server Provisioning
+* Nginx Deployment Automation
+
+---
+
+## MODULE 14 - Monitoring & Observability
+
+### Topics Covered
 
 * Prometheus
 * Grafana
 * AlertManager
+* ELK Stack
+* Node Exporter
+* Black Box Exporter
+* Log Monitoring
+* Alerting
+
+### Projects
+
+* Monitoring Stack with Docker
+* Kubernetes Monitoring
+* Application Monitoring
+* ELK Logging Stack
 
 ---
 
-## 📖 Learning Roadmap
+## MODULE 15 - Python for DevOps
 
-### Phase 1
+### Topics Covered
 
-* Linux
-* Git & GitHub
-* Shell Scripting
+* Python Fundamentals
+* Functions
+* Modules
+* File Handling
+* APIs
+* Automation Scripts
+* Boto3
+* Docker SDK
+* Kubernetes SDK
 
-### Phase 2
+### Projects
 
-* AWS
-* Docker
-* Jenkins
+* AWS Automation
+* Docker Automation
+* Kubernetes Automation
 
-### Phase 3
+---
 
-* SonarQube
-* DevSecOps
-* Nexus
+## MODULE 16 - MLOps & AI
 
-### Phase 4
+### Topics Covered
 
-* Terraform
-* Ansible
+* Machine Learning Basics
+* Data Versioning
+* Model Registry
+* Training Pipelines
+* MLOps Workflow
+* AI Infrastructure Concepts
 
-### Phase 5
+### Projects
 
-* Kubernetes
-* Helm
-* ArgoCD
+* ML Pipeline Automation
+* AI Operations Workflow
 
-### Phase 6
+---
 
+## MODULE 17 - GitLab CI/CD
+
+### Topics Covered
+
+* GitLab Pipelines
+* Runners
+* Security Stages
+* Secrets Management
 * Monitoring
-* Prometheus
-* Grafana
+* Logging
 
-### Phase 7
+### Projects
 
-* AI for DevOps
-* MLOps Fundamentals
-
----
-
-## 📌 Current Focus
-
-* Terraform
-* Kubernetes
-* Prometheus
-* Grafana
-* ArgoCD
+* GitLab DevSecOps Pipeline
+* GitLab 3-Tier Deployment
 
 ---
 
-## 🤝 Connect With Me
+## MODULE 18 - GitHub Actions
 
-### LinkedIn
+### Topics Covered
 
-[www.linkedin.com/in/shahe-alam-6a552b320](http://www.linkedin.com/in/shahe-alam-6a552b320)
+* Workflow Automation
+* CI/CD Pipelines
+* Security Scanning
+* Testing
+* Docker Build & Push
+* Kubernetes Deployment
 
-### GitHub
+### Projects
 
-https://github.com/WebXWizard
+* GitHub Actions End-to-End Pipeline
+* Microservices CI/CD
+* QA & Production Workflows
 
 ---
 
-## ⭐ About Me
+# 🏆 Capstone Projects
 
-I am a BCA Graduate (2025) and an aspiring DevOps Engineer with hands-on experience in Linux, AWS, Docker, Jenkins, GitHub Actions, and CI/CD automation. I enjoy building real-world projects and continuously learning modern cloud and DevOps technologies.
+* DevSecOps Mega Project
+* Kubernetes Full Stack Deployment
+* GitOps Project using ArgoCD
+* Monitoring Stack Project
+* Terraform Infrastructure Project
+* Azure DevOps Project
+* GitHub Actions Enterprise Pipeline
+* Kubernetes Microservices Architecture
 
 ---
 
-⭐ If you find this repository useful, feel free to star it and follow my DevOps journey.
+# 🛠️ Technologies
+
+Linux • Git • GitHub • AWS • Azure • Docker • Jenkins • SonarQube • Trivy • Nexus • Terraform • Ansible • Kubernetes • Helm • ArgoCD • Prometheus • Grafana • ELK • Python • GitLab CI/CD • GitHub Actions • AI for DevOps
+
+---
+
+# 📫 Connect With Me
+
+**GitHub:** https://github.com/WebXWizard
+
+**LinkedIn:** https://www.linkedin.com/in/shahe-alam-6a552b320
+
+---
+
+⭐ Star this repository if you find it useful and follow my journey towards becoming a DevOps Engineer.
