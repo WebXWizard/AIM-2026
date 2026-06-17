@@ -1,0 +1,32 @@
+---
+- name: Automate web server setup
+  hosts: webservers
+  become: yes
+  tasks:
+    - name: Update apt database cache
+      apt:
+        update_cache: yes
+        cache_valid_time: 3600
+
+    - name: Install Nginx server package
+      apt:
+        name: nginx
+        state: present
+
+    - name: Start Nginx service and enable it
+      service:
+        name: nginx
+        state: started
+        enabled: yes
+
+    - name: Deploy custom index file
+      copy:
+        content: "<h1>Server configured automatically via Ansible!</h1>"
+        dest: /var/www/html/index.html
+        mode: '0644'
+
+    - name: Allow HTTP traffic in UFW firewall
+      ufw:
+        rule: allow
+        port: '80'
+        proto: tcp

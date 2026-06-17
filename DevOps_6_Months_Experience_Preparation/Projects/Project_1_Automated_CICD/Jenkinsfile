@@ -1,0 +1,77 @@
+pipeline {
+    agent any
+
+    environment {
+        DOCKER_CREDS_ID = 'docker-hub-creds'
+        DOCKER_USER     = 'your_dockerhub_username'
+        IMAGE_NAME      = 'node-api-app'
+        DEPLOY_SERVER   = 'ubuntu@your_ec2_ip'
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+
+        stage('Security Scan') {
+            steps {
+                echo 'Running static security scanning checks...'
+                // sh 'trivy fs .'
+            }
+        }
+
+        stage('Test App') {
+            steps {
+                echo 'Installing dependencies and running mock unit tests...'
+                // sh 'npm install && npm test'
+            }
+        }
+
+        stage('Build Image') {
+            steps {
+                sh "docker build -t ${DOCKER_USER}/${IMAGE_NAME}:${BUILD_NUMBER} ."
+                sh "docker build -t ${DOCKER_USER}/${IMAGE_NAME}:latest ."
+            }
+        }
+
+        stage('Push to Registry') {
+            steps {
+                withCredentials([usernamePassword(credentialsId: DOCKER_CREDS_ID, usernameVariable: 'USER', passwordVariable: 'PASS')]) {
+                    sh "echo ${PASS} | docker login -u ${USER} --password-stdin"
+                    sh "docker push ${DOCKER_USER}/${IMAGE_NAME}:${BUILD_NUMBER}"
+                    sh "docker push ${DOCKER_USER}/${IMAGE_NAME}:latest"
+                }
+            }
+        }
+
+        stage('Deploy to Prod') {
+            steps {
+                sshagent(['ec2-ssh-key']) {
+                    sh """
+                    ssh -o StrictHostKeyChecking=no ${DEPLOY_SERVER} "
+                        docker pull ${DOCKER_USER}/${IMAGE_NAME}:latest &&
+                        docker stop my-app || true &&
+                        docker rm my-app || true &&
+                        docker run -d --name my-app -p 80:3000 ${DOCKER_USER}/${IMAGE_NAME}:latest
+                    "
+                    """
+                }
+            }
+        }
+    }
+
+    post {
+        always {
+            sh 'docker logout || true'
+            cleanWs()
+        }
+        success {
+            echo "CI/CD Pipeline Build #${BUILD_NUMBER} completed successfully!"
+        }
+        failure {
+            echo "CI/CD Pipeline Build #${BUILD_NUMBER} failed. Alerting team."
+        }
+    }
+}

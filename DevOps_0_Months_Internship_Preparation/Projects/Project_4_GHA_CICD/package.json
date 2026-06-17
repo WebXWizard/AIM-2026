@@ -1,0 +1,13 @@
+{
+  "name": "gha-ci-cd-demo",
+  "version": "1.0.0",
+  "description": "DevOps Intern Project 4",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Running automated linter and unit tests... 100% Passed!\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

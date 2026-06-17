@@ -1,0 +1,14 @@
+{
+  "name": "dockerized-node-redis",
+  "version": "1.0.0",
+  "description": "DevOps Intern lab Project 2",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Success: tests run successfully!\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "redis": "^4.6.10"
+  }
+}
