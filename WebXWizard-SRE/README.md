@@ -25,8 +25,19 @@ Every module and file in this repository is designed using a strict **10-step te
 * 📂 **01: Architecture & Containers**: [01_Architecture_Containers.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_04_Docker/01_Architecture_Containers.md) - Namespaces, cgroups, images, container runtime, docker network, and storage.
 * 📂 **02: Dockerfiles & Compose**: [02_Dockerfiles_Compose.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_04_Docker/02_Dockerfiles_Compose.md) - Multi-stage builds, Node/Java/Python Dockerfiles, and compose orchestration.
 
-### [Module 5: AWS](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_05_Aws/)
-* 📂 **01: Core Services**: [01_Core_Services.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_05_Aws/01_Core_Services.md) - IAM roles, VPC, EC2 instances, S3 storage, ASG, and EKS clusters.
+### [Module 5: AWS (WebXWizard Modular)](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/)
+* 📂 **01: Core Services**: [01_Core_Services.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/01_Core_Services.md) - Baseline overview of AWS core infrastructure.
+* 📂 **02: IAM**: [IAM.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/IAM.md) - Authentication, policies, roles, and security boundaries.
+* 📂 **03: EC2**: [EC2.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/EC2.md) - Virtual machines, storage sizing, purchase types, and metadata configuration.
+* 📂 **04: VPC**: [VPC.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/VPC.md) - Subnets, NAT gateways, route tables, security groups, and endpoints.
+* 📂 **05: S3**: [S3.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/S3.md) - Object storage, lifecycle policies, replication, and access security.
+* 📂 **06: Lambda**: [Lambda.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/Lambda.md) - Serverless compute, performance tuning, scaling behaviors, and triggers.
+* 📂 **07: Load Balancers**: [Load_Balancers.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/Load_Balancers.md) - ALB routing, NLB socket proxying, SSL terminations, and health checks.
+* 📂 **08: RDS**: [RDS.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/RDS.md) - Relational databases, Multi-AZ hot standby, read replicas, and backup policies.
+* 📂 **09: ECS & ECR**: [ECS_ECR.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/ECS_ECR.md) - Containers on AWS, ECR registry pushes, task definitions, and Fargate scaling.
+* 📂 **10: ELK Stack**: [ELK_Stack.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/ELK_Stack.md) - Centralized logging, Elasticsearch indexing, Logstash Grok pipelines, and Kibana visualizations.
+* 📂 **11: CloudWatch**: [CloudWatch.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/CloudWatch.md) - System monitoring, custom metrics agent, log insight queries, and SNS alarms.
+* 📂 **12: Route 53**: [Route53.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/Route53.md) - DNS name servers, hosted zones, Alias routing, failover, and ACM validations.
 
 ### [Module 6: Terraform](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_06_Terraform/)
 * 📂 **01: IaC, State & Modules**: [01_Iac_State_Modules.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_06_Terraform/01_Iac_State_Modules.md) - Providers, Remote state locking via S3/DynamoDB, and infrastructure modules.
@@ -47,7 +58,14 @@ Every module and file in this repository is designed using a strict **10-step te
 ### [Module 11: GitOps](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_11_Gitops/)
 * 📂 **01: ArgoCD & GitOps Workflows**: [01_Gitops_Argocd.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_11_Gitops/01_Gitops_Argocd.md) - GitOps principles, declarative continuous deployment, ArgoCD synchronization loop.
 
+## 🚀 Portfolio Projects (From Your Resume)
+* 🛠️ **Project 1: Automated MERN Build Workflow**: [automated-mern-build-workflow/](file:///c:/Users/shahealam/Desktop/AIM-2026/automated-mern-build-workflow/) - A complete multi-tier task manager containerized with Docker/Compose, served behind Nginx proxy, and provisioned on AWS using Terraform. Includes GitHub Actions pipeline validation.
+* 🏗️ **Project 2: Terraform AWS Network Infrastructure**: [terraform-aws-network-infrastructure/](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Projects/terraform-aws-network-infrastructure/) - Highly available multi-AZ network VPC layout with NAT gateways, route tables, and S3/DynamoDB remote state locking.
+* 🎙️ **Study Guide: DevOps Interview Explainer Guide**: [Project_Interviewer_Explainer.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Projects/Project_Interviewer_Explainer.md) - Simple language project pitches, design justifications, and answers to common interviewer questions.
+
+
 ---
+
 
 ## 🎯 Technical Interview Prep Guides
 * 📝 **Linux 100 Q&A**: [Linux_Qa_100.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Interview_Prep/Linux_Qa_100.md)

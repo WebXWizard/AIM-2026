@@ -13,7 +13,7 @@ An extensive, modular study guide covering 11 core modules designed using a stri
 * 🌐 **Networking & Nginx**: [Protocols & DNS](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_02_Networking/01_Protocols_Osi_Dns.md) • [Reverse Proxy & SSL & VPC](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_02_Networking/02_Nginx_Ssl_Vpc.md)
 * 🐙 **Git**: [Git Architecture & Workflows](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_03_Git/01_Git_Architecture.md)
 * 🐳 **Docker**: [Architecture & Containers](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_04_Docker/01_Architecture_Containers.md) • [Dockerfiles & Compose](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_04_Docker/02_Dockerfiles_Compose.md)
-* ☁️ **AWS Cloud**: [Core Services](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_05_Aws/01_Core_Services.md)
+* ☁️ **AWS Cloud**: [Core Services](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_05_Aws/01_Core_Services.md) (Modular: [IAM](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/IAM.md) • [EC2](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/EC2.md) • [VPC](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/VPC.md) • [S3](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/S3.md) • [Lambda](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/Lambda.md) • [Load Balancers](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/Load_Balancers.md) • [RDS](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/RDS.md) • [ECS & ECR](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/ECS_ECR.md) • [ELK Stack](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/ELK_Stack.md) • [CloudWatch](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/CloudWatch.md) • [Route 53](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Module_05_Aws/Route53.md))
 * 🏗️ **Infrastructure as Code**: [Terraform Modules & State](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_06_Terraform/01_Iac_State_Modules.md)
 * 🔄 **Pipelines**: [GitHub Actions & Jenkins CI/CD](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_07_Cicd/01_Github_Actions_Jenkins.md)
 * ☸️ **Kubernetes**: [K8s Architecture](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_08_Kubernetes/01_K8s_Architecture.md) • [Core Objects & Manifests](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_08_Kubernetes/02_K8s_Objects.md)
@@ -34,8 +34,12 @@ For fast learning and review before technical interviews:
 
 ---
 
-### 🚀 2. [Automated MERN Build Workflow](file:///c:/Users/shahealam/Desktop/AIM-2026/automated-mern-build-workflow/)
-A containerized multi-tier task manager application deployed to AWS EC2 using Infrastructure as Code (Terraform), reverse-proxy routing (Nginx), and build automation pipelines (GitHub Actions).
+### 🚀 2. [WebXWizard Portfolio Projects](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Projects/)
+Hands-on production projects matching your resume credentials:
+* 🛠️ **Project 1**: [Automated MERN Build Workflow](file:///c:/Users/shahealam/Desktop/AIM-2026/automated-mern-build-workflow/) - Multi-tier containerized Task Manager served via Nginx and automated with GitHub Actions.
+* 🏗️ **Project 2**: [Terraform AWS Network Infrastructure](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Projects/terraform-aws-network-infrastructure/) - Highly available multi-AZ network VPC layout with S3/DynamoDB state locking.
+* 🎙️ **Study Guide**: [DevOps Interview Explainer Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Projects/Project_Interviewer_Explainer.md) - Simple language project pitches, design justifications, and answers to common interviewer questions.
+
 
 ---
 
@@ -43,3 +47,5 @@ A containerized multi-tier task manager application deployed to AWS EC2 using In
 * [Devops_Mastery/](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/): Contains the 11 course modules, labs, assignments, and revision files.
 * [DevOps+Cloud+AI/](file:///c:/Users/shahealam/Desktop/AIM-2026/DevOps+Cloud+AI/): Original syllabus guidelines and bootcamp reference files.
 * [WebXWizard-SRE/](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/): Cloned configurations for your Git tracking.
+* [automated-mern-build-workflow/](file:///c:/Users/shahealam/Desktop/AIM-2026/automated-mern-build-workflow/): The containerized full-stack project from your resume.
+
