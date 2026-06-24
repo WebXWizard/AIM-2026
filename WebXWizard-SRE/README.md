@@ -68,10 +68,18 @@ Every module and file in this repository is designed using a strict **10-step te
 
 
 ## 🎯 Technical Interview Prep Guides
-* 📝 **Linux 100 Q&A**: [Linux_Qa_100.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Interview_Prep/Linux_Qa_100.md)
-* 📝 **Networking 100 Q&A**: [Networking_Qa_100.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Interview_Prep/Networking_Qa_100.md)
-* 📝 **DevOps Core & Cloud Q&A**: [Cloud_Devops_Qa.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Interview_Prep/Cloud_Devops_Qa.md)
-* 📝 **System Design & Scenarios**: [Behavioral_Scenario_Qa.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Interview_Prep/Behavioral_Scenario_Qa.md)
+* 🐧 **Linux**: [Linux_Qa_100.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Linux_Qa_100.md) (Core operations, logs, boot, CPU).
+* 🌐 **Networking**: [Networking_Qa_100.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Networking_Qa_100.md) (OSI, sockets, Nginx, VPC).
+* 🐙 **Git & GitHub**: [Git_Github_Prep.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Git_Github_Prep.md) (Branching, merge/rebase, cherry-pick, conflicts).
+* 🐳 **Docker**: [Docker_Containers_Prep.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Docker_Containers_Prep.md) (Namespaces, cgroups, layers caching, volumes).
+* ☁️ **AWS Cloud**: [AWS_Cloud_Prep.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/AWS_Cloud_Prep.md) (VPC, IAM, RDS, Route 53, ALB, ECS).
+* 🏗️ **Terraform**: [Terraform_Iac_Prep.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Terraform_Iac_Prep.md) (State file, S3 locks, local/vars, modules).
+* 🔄 **CI/CD Pipelines**: [Cicd_Pipelines_Prep.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Cicd_Pipelines_Prep.md) (GitHub Actions, jobs/steps, secrets, caching).
+* ☸️ **Kubernetes**: [Kubernetes_Prep.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Kubernetes_Prep.md) (Control plane, worker node, Pods, Services, Secrets).
+* 📦 **Ansible**: [Ansible_Configuration_Prep.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Ansible_Configuration_Prep.md) (Agentless, inventory, playbooks, handlers, roles).
+* 📊 **Observability**: [Monitoring_Observability_Prep.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Monitoring_Observability_Prep.md) (Prometheus, gauges/counters, ELK pipeline, Filebeat).
+* 🔁 **GitOps**: [Gitops_Argocd_Prep.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Gitops_Argocd_Prep.md) (Push vs pull CD, ArgoCD state sync, drift, self-heal).
+* 🙋‍♂️ **Behavioral & Scenarios**: [Behavioral_Scenario_Qa.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Behavioral_Scenario_Qa.md) (STAR scenario responses, incident troubleshooting).
 
 ---
 
