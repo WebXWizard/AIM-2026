@@ -7,6 +7,23 @@ Every module and file in this repository is designed using a strict **10-step te
 ---
 
 ## 🗺️ Curriculum Roadmap
+* 🗺️ **DevOps Intern to SRE Roadmap**: [Junior_Devops_Engineer/Roadmap.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/Roadmap.md) - The complete 1-Year experience roadmap and interview syllabus.
+  - 🐧 [Module 1: Linux Core Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/01_Linux.md)
+  - 🌐 [Module 2: Networking Core Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/02_Networking.md)
+  - 🐙 [Module 3: Git & GitHub Core Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/03_Git_Github.md)
+  - 🐚 [Module 4: Bash Scripting Core Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/04_Bash_Scripting.md)
+  - 🐳 [Module 5: Docker Core Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/05_Docker.md)
+  - ☸️ [Module 6: Kubernetes Core Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/06_Kubernetes.md)
+  - ☁️ [Module 7: AWS Cloud Core Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/07_AWS_Cloud.md)
+  - 🏗️ [Module 8: Terraform Core Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/08_Terraform.md)
+  - 🔄 [Module 9: CI/CD Core Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/09_CI_CD.md)
+  - 🚀 [Module 10: Nginx Core Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/10_Nginx.md)
+  - 📊 [Module 11: Monitoring Core Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/11_Observability.md)
+  - 🔒 [Module 12: Security Core Guide](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/12_Security.md)
+  - 📄 [9 Core YAML Mastery Configurations](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/Core_Yaml_Mastery.md)
+  - 📝 [YAML Fundamentals](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/14_yaml_fundamentals.md)
+  - 📝 [YAML Short Notes](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/13_yaml.md)
+
 
 ### [Module 1: Linux](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_01_Linux/)
 * 📂 **01: Architecture & Kernel**: [01_Architecture_Kernel.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/Module_01_Linux/01_Architecture_Kernel.md) - Kernel space, User space, System calls, Shells, and the Linux boot flow.
@@ -68,6 +85,8 @@ Every module and file in this repository is designed using a strict **10-step te
 
 
 ## 🎯 Technical Interview Prep Guides
+* 📄 **Core YAML Mastery**: [Core_Yaml_Mastery.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Core_Yaml_Mastery.md) (The 5 core configuration templates every DevOps intern should know from memory).
+* 🐳 **Core Dockerfiles Mastery**: [Core_Dockerfiles_Mastery.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Core_Dockerfiles_Mastery.md) (The 5 core container builds every DevOps intern should know from memory).
 * 🐧 **Linux**: [Linux_Qa_100.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Linux_Qa_100.md) (Core operations, logs, boot, CPU).
 * 🌐 **Networking**: [Networking_Qa_100.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Networking_Qa_100.md) (OSI, sockets, Nginx, VPC).
 * 🐙 **Git & GitHub**: [Git_Github_Prep.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Git_Github_Prep.md) (Branching, merge/rebase, cherry-pick, conflicts).

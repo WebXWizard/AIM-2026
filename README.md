@@ -27,7 +27,8 @@ An extensive, modular study guide covering 11 core modules designed using a stri
 
 For fast learning and review before technical interviews:
 * ⚡ **One-Shot Revision Guide**: [One_Shot_Revision_Guide.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/One_Shot_Revision_Guide.md) (All-in-one cheat sheet summarizing concepts, commands, architecture, and troubleshooting).
-* ⚡ **One-Shot Revision Guide**: [One_Shot_Revision_Guide.md](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/One_Shot_Revision_Guide.md) (All-in-one cheat sheet summarizing concepts, commands, architecture, and troubleshooting).
+* 📄 **Core YAML Mastery**: [Core_Yaml_Mastery.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Core_Yaml_Mastery.md) (The 5 core configuration templates every DevOps intern should know from memory).
+* 🐳 **Core Dockerfiles Mastery**: [Core_Dockerfiles_Mastery.md](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Core_Dockerfiles_Mastery.md) (The 5 core container builds every DevOps intern should know from memory).
 * 🎯 **WebXWizard SRE Interview Prep Portal**: [Interview_Prep/](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/) (Topic-by-topic guides for [Linux](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Linux_Qa_100.md) • [Networking](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Networking_Qa_100.md) • [Git](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Git_Github_Prep.md) • [Docker](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Docker_Containers_Prep.md) • [AWS](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/AWS_Cloud_Prep.md) • [Terraform](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Terraform_Iac_Prep.md) • [CI/CD](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Cicd_Pipelines_Prep.md) • [Kubernetes](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Kubernetes_Prep.md) • [Ansible](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Ansible_Configuration_Prep.md) • [Observability](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Monitoring_Observability_Prep.md) • [GitOps](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Gitops_Argocd_Prep.md) • [Behavioral](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/Interview_Prep/Behavioral_Scenario_Qa.md)).
 
 ---
@@ -45,5 +46,21 @@ Hands-on production projects matching your resume credentials:
 * [Devops_Mastery/](file:///c:/Users/shahealam/Desktop/AIM-2026/Devops_Mastery/): Contains the 11 course modules, labs, assignments, and revision files.
 * [DevOps+Cloud+AI/](file:///c:/Users/shahealam/Desktop/AIM-2026/DevOps+Cloud+AI/): Original syllabus guidelines and bootcamp reference files.
 * [WebXWizard-SRE/](file:///c:/Users/shahealam/Desktop/AIM-2026/WebXWizard-SRE/): Cloned configurations for your Git tracking.
+* [Junior_Devops_Engineer/](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/): Contains the DevOps 1-Year Experience Career Roadmap and resources.
+  - 🐧 [Module 1: Linux Systems Administration](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/01_Linux.md)
+  - 🌐 [Module 2: Networking Deep-Dive](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/02_Networking.md)
+  - 🐙 [Module 3: Git & GitHub (Collaboration & Code Control)](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/03_Git_Github.md)
+  - 🐚 [Module 4: Bash Scripting (Operations Automation)](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/04_Bash_Scripting.md)
+  - 🐳 [Module 5: Docker (Containers Virtualization)](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/05_Docker.md)
+  - ☸️ [Module 6: Kubernetes (Production Container Orchestration)](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/06_Kubernetes.md)
+  - ☁️ [Module 7: AWS Cloud Infrastructure](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/07_AWS_Cloud.md)
+  - 🏗️ [Module 8: Terraform (Infrastructure as Code)](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/08_Terraform.md)
+  - 🔄 [Module 9: CI/CD Automation (Pipelines Control)](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/09_CI_CD.md)
+  - 🚀 [Module 10: Nginx (Reverse Proxy & Load Balancing)](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/10_Nginx.md)
+  - 📊 [Module 11: Monitoring & Logging (Observability)](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/11_Observability.md)
+  - 🔒 [Module 12: Security Best Practices](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/12_Security.md)
+  - 📄 [9 Core YAML Mastery Configurations](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/Core_Yaml_Mastery.md)
+  - 📝 [YAML Fundamentals](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/14_yaml_fundamentals.md)
+  - 📝 [YAML Short Notes](file:///c:/Users/shahealam/Desktop/AIM-2026/Junior_Devops_Engineer/13_yaml.md)
 * [automated-mern-build-workflow/](file:///c:/Users/shahealam/Desktop/AIM-2026/automated-mern-build-workflow/): The containerized full-stack project from your resume.
 
