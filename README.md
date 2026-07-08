@@ -4,6 +4,26 @@
 
 ---
 
+# 🚀 DevOps Mastery Roadmap (40 Days)
+
+A fast-paced, highly detailed roadmap to master DevOps and Cloud Engineering in 40 days, complete with mermaid diagrams, hands-on labs, command references, and comprehensive interview questions.
+
+| Phase | Days | Topic / Deliverable | Links |
+| :--- | :--- | :--- | :--- |
+| **Phase 1** | Days 1–5 | **Linux Fundamentals** | [README](file:///c:/Users/hp/Desktop/AIM-2026/01-Linux/README.md) • [Labs](file:///c:/Users/hp/Desktop/AIM-2026/01-Linux/Labs.md) • [Cheat Sheet](file:///c:/Users/hp/Desktop/AIM-2026/01-Linux/CheatSheet.md) • [Q&A (100+)](file:///c:/Users/hp/Desktop/AIM-2026/01-Linux/InterviewQuestions.md) |
+| **Phase 2** | Days 6–8 | **Computer Networking** | [README](file:///c:/Users/hp/Desktop/AIM-2026/02-Networking/README.md) • [Labs](file:///c:/Users/hp/Desktop/AIM-2026/02-Networking/Labs.md) • [Cheat Sheet](file:///c:/Users/hp/Desktop/AIM-2026/02-Networking/CheatSheet.md) • [Q&A (50+)](file:///c:/Users/hp/Desktop/AIM-2026/02-Networking/InterviewQuestions.md) |
+| **Phase 3** | Days 9–10 | **Git & GitHub** | [README](file:///c:/Users/hp/Desktop/AIM-2026/03-Git-GitHub/README.md) • [Labs](file:///c:/Users/hp/Desktop/AIM-2026/03-Git-GitHub/Labs.md) • [Cheat Sheet](file:///c:/Users/hp/Desktop/AIM-2026/03-Git-GitHub/CheatSheet.md) • [Q&A (50+)](file:///c:/Users/hp/Desktop/AIM-2026/03-Git-GitHub/InterviewQuestions.md) |
+| **Phase 4** | Days 11–15 | **Docker Containerization** | [README](file:///c:/Users/hp/Desktop/AIM-2026/04-Docker/README.md) • [Labs](file:///c:/Users/hp/Desktop/AIM-2026/04-Docker/Labs.md) • [Cheat Sheet](file:///c:/Users/hp/Desktop/AIM-2026/04-Docker/CheatSheet.md) • [Q&A (50+)](file:///c:/Users/hp/Desktop/AIM-2026/04-Docker/InterviewQuestions.md) |
+| **Phase 5** | Days 16–20 | **CI/CD Pipelines** | [README](file:///c:/Users/hp/Desktop/AIM-2026/05-CICD/README.md) • [Labs](file:///c:/Users/hp/Desktop/AIM-2026/05-CICD/Labs.md) • [Cheat Sheet](file:///c:/Users/hp/Desktop/AIM-2026/05-CICD/CheatSheet.md) • [Q&A (50+)](file:///c:/Users/hp/Desktop/AIM-2026/05-CICD/InterviewQuestions.md) |
+| **Phase 6** | Days 21–27 | **AWS Cloud Administration** | [README](file:///c:/Users/hp/Desktop/AIM-2026/06-AWS/README.md) • [Labs](file:///c:/Users/hp/Desktop/AIM-2026/06-AWS/Labs.md) • [Cheat Sheet](file:///c:/Users/hp/Desktop/AIM-2026/06-AWS/CheatSheet.md) • [Q&A (100+)](file:///c:/Users/hp/Desktop/AIM-2026/06-AWS/InterviewQuestions.md) |
+| **Phase 7** | Day 28 | **Nginx Web Server** | [README](file:///c:/Users/hp/Desktop/AIM-2026/07-Nginx/README.md) • [Labs](file:///c:/Users/hp/Desktop/AIM-2026/07-Nginx/Labs.md) • [Cheat Sheet](file:///c:/Users/hp/Desktop/AIM-2026/07-Nginx/CheatSheet.md) • [Q&A (50+)](file:///c:/Users/hp/Desktop/AIM-2026/07-Nginx/InterviewQuestions.md) |
+| **Phase 8** | Days 29–31 | **Bash & Ansible** | [README](file:///c:/Users/hp/Desktop/AIM-2026/08-Bash-Ansible/README.md) • [Labs](file:///c:/Users/hp/Desktop/AIM-2026/08-Bash-Ansible/Labs.md) • [Cheat Sheet](file:///c:/Users/hp/Desktop/AIM-2026/08-Bash-Ansible/CheatSheet.md) • [Q&A (50+)](file:///c:/Users/hp/Desktop/AIM-2026/08-Bash-Ansible/InterviewQuestions.md) |
+| **Phase 9** | Days 32–34 | **Terraform IaC** | [README](file:///c:/Users/hp/Desktop/AIM-2026/09-Terraform/README.md) • [Labs](file:///c:/Users/hp/Desktop/AIM-2026/09-Terraform/Labs.md) • [Cheat Sheet](file:///c:/Users/hp/Desktop/AIM-2026/09-Terraform/CheatSheet.md) • [Q&A (50+)](file:///c:/Users/hp/Desktop/AIM-2026/09-Terraform/InterviewQuestions.md) |
+| **Phase 10** | Days 35–39 | **Kubernetes Orchestration** | [README](file:///c:/Users/hp/Desktop/AIM-2026/10-Kubernetes/README.md) • [Labs](file:///c:/Users/hp/Desktop/AIM-2026/10-Kubernetes/Labs.md) • [Cheat Sheet](file:///c:/Users/hp/Desktop/AIM-2026/10-Kubernetes/CheatSheet.md) • [Q&A (100+)](file:///c:/Users/hp/Desktop/AIM-2026/10-Kubernetes/InterviewQuestions.md) |
+| **Phase 11** | Day 40 | **Monitoring Stack** | [README](file:///c:/Users/hp/Desktop/AIM-2026/11-Monitoring/README.md) • [Labs](file:///c:/Users/hp/Desktop/AIM-2026/11-Monitoring/Labs.md) • [Cheat Sheet](file:///c:/Users/hp/Desktop/AIM-2026/11-Monitoring/CheatSheet.md) • [Q&A (50+)](file:///c:/Users/hp/Desktop/AIM-2026/11-Monitoring/InterviewQuestions.md) |
+
+---
+
 # 👨‍💻 About This Repository
 
 This repository contains my complete DevOps learning journey, including:
