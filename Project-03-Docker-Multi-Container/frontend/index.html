@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker Multi-Container Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="logo">🐳</div>
+        <h1>Docker Multi-Container App</h1>
+        <p class="subtitle">Frontend (Nginx) &bull; Backend (Node.js Express) &bull; Database (PostgreSQL)</p>
+        
+        <div class="action-box">
+            <button id="checkHealthBtn">⚡ Test Connection to Database</button>
+        </div>
+
+        <div id="statusContainer" class="status-container hidden">
+            <div id="statusBadge" class="badge">Checking...</div>
+            <pre id="jsonOutput"></pre>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('checkHealthBtn').addEventListener('click', async () => {
+            const statusContainer = document.getElementById('statusContainer');
+            const statusBadge = document.getElementById('statusBadge');
+            const jsonOutput = document.getElementById('jsonOutput');
+
+            statusContainer.classList.remove('hidden');
+            statusBadge.className = 'badge loading';
+            statusBadge.innerText = 'Connecting to Backend API...';
+            jsonOutput.innerText = '';
+
+            try {
+                const response = await fetch('/api/health');
+                const data = await response.json();
+
+                if (response.ok) {
+                    statusBadge.className = 'badge success';
+                    statusBadge.innerText = 'Connected & Health Check OK!';
+                    jsonOutput.innerText = JSON.stringify(data, null, 2);
+                } else {
+                    statusBadge.className = 'badge error';
+                    statusBadge.innerText = 'Error from Backend API';
+                    jsonOutput.innerText = JSON.stringify(data, null, 2);
+                }
+            } catch (err) {
+                statusBadge.className = 'badge error';
+                statusBadge.innerText = 'Network Error / API Unreachable';
+                jsonOutput.innerText = err.message;
+            }
+        });
+    </script>
+</body>
+</html>
